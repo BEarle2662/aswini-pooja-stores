@@ -9,7 +9,7 @@ const Footer: React.FC = () => {
           <div>
             <div className="flex items-center space-x-3 mb-4">
               <Heart className="w-8 h-8 text-yellow-400 fill-current" />
-              <h3 className="text-2xl font-bold">Divine Pooja</h3>
+              <h3 className="text-2xl font-bold">Aswini pooja stores</h3>
             </div>
             <p className="text-red-200 mb-4">
               Bringing divine blessings to your doorstep with authentic, blessed Pooja items.
@@ -24,7 +24,7 @@ const Footer: React.FC = () => {
             <div className="space-y-3">
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-yellow-400" />
-                <span className="text-red-200">+91 98765 43210</span>
+                <span className="text-red-200">+91 82978 71040</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-yellow-400" />
@@ -32,7 +32,7 @@ const Footer: React.FC = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <MapPin className="w-5 h-5 text-yellow-400" />
-                <span className="text-red-200">Hyderabad, India</span>
+                <span className="text-red-200">Visakhapatnam, Andhra pradesh</span>
               </div>
             </div>
           </div>
@@ -50,7 +50,7 @@ const Footer: React.FC = () => {
 
         <div className="border-t border-red-700 mt-8 pt-8 text-center">
           <p className="text-red-300">
-            © 2025 Divine Pooja. Made with ❤️ for devotional hearts.
+            © 2025 Aswini pooja stores. Made with ❤️ for devotional hearts.
           </p>
         </div>
       </div>

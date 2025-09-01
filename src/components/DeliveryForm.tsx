@@ -80,7 +80,7 @@ const DeliveryForm: React.FC<DeliveryFormProps> = ({ isOpen, onClose, onSubmit }
               onChange={handleChange}
               required
               className="w-full px-4 py-3 border-2 border-yellow-200 rounded-xl focus:border-red-500 focus:outline-none transition-colors duration-200"
-              placeholder="+91 98765 43210"
+              placeholder="+91 82978 71040"
             />
           </div>
 

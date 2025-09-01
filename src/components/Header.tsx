@@ -16,7 +16,7 @@ const Header: React.FC<HeaderProps> = ({ onCartClick }) => {
           <div className="flex items-center space-x-3">
             <Heart className="w-8 h-8 text-red-600 fill-current" />
             <div>
-              <h1 className="text-2xl md:text-3xl font-bold text-red-800">Divine Pooja</h1>
+              <h1 className="text-2xl md:text-3xl font-bold text-red-800">Aswini pooja stores</h1>
               <p className="text-sm text-red-600 hidden md:block">Sacred Items for Sacred Moments</p>
             </div>
           </div>
@@ -24,7 +24,7 @@ const Header: React.FC<HeaderProps> = ({ onCartClick }) => {
           <div className="flex items-center space-x-4">
             <div className="hidden md:flex items-center space-x-2 text-red-700">
               <Phone className="w-4 h-4" />
-              <span className="text-sm font-medium">+91 98765 43210</span>
+              <span className="text-sm font-medium">+91 82978 71040</span>
             </div>
             
             <button

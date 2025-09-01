@@ -48,7 +48,7 @@ const Hero: React.FC<HeroProps> = ({ onCTAClick }) => {
           <div className="relative">
             <div className="bg-white rounded-3xl shadow-2xl p-8 transform rotate-2 hover:rotate-0 transition-transform duration-500">
               <img
-                src="https://images.pexels.com/photos/6231913/pexels-photo-6231913.jpeg?auto=compress&cs=tinysrgb&w=600"
+                src="https://as2.ftcdn.net/v2/jpg/09/32/09/11/1000_F_932091158_sCGI94j2p1I3gRLkrK4qGMlwrjhfpufq.jpg"
                 alt="Traditional Pooja Setup"
                 className="w-full h-64 md:h-80 object-cover rounded-2xl"
               />

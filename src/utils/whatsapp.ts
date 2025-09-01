@@ -15,7 +15,7 @@ export const generateWhatsAppMessage = (customer: Customer, items: CartItem[], t
 
   const randomQuote = inspirationalQuotes[Math.floor(Math.random() * inspirationalQuotes.length)];
 
-  return `🙏 *Namaste from Divine Pooja!*
+  return `🙏 *Namaste from Aswini pooja stores!*
 
 Thank you for your order, ${customer.name}! 
 
@@ -35,7 +35,7 @@ ${randomQuote}
 
 We will prepare your order with love and devotion. Our team will contact you for confirmation and delivery updates.
 
-*Divine Pooja Team*
+*Aswini pooja stores Team*
 🏪 Making your Pooja preparations simple, joyful & complete!`;
 };
 
